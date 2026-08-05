@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import ast,sys; ast.parse\\(open\\(r'D:\\\\exam\\\\engine_report.py',encoding='utf-8'\\).read\\(\\)\\); print\\('syntax OK'\\)\"; Get-ChildItem D:\\\\exam -Filter *.mp4 | Select-Object Name, Length)",
+      "PowerShell(Out-File *)"
+    ]
+  }
+}

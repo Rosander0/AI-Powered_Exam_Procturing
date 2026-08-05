@@ -1,0 +1,25 @@
+# Tracker tuned for SEATED, STATIC subjects (exam hall) rather than pedestrians.
+# Save as exam_tracker.yaml next to engine_v2.py
+# Use with:  model.track(..., tracker="exam_tracker.yaml")
+
+tracker_type: botsort
+
+# A weak detection may CONTINUE an existing track, but must be strong to
+# CREATE a new one. This is the single biggest lever against ID explosion.
+track_high_thresh: 0.25
+track_low_thresh: 0.10
+new_track_thresh: 0.60      # default 0.25 -> much harder to spawn a new ID
+
+# Keep a lost person "alive" far longer, so when they reappear after an
+# occlusion they reclaim their ORIGINAL id instead of getting a new one.
+track_buffer: 300           # default 30 (= ~10s at 30fps here)
+
+match_thresh: 0.90          # default 0.8 -> more permissive re-matching
+fuse_score: true
+
+# Camera is fixed on a tripod/wall, so disable global motion compensation.
+gmc_method: none
+
+proximity_thresh: 0.50
+appearance_thresh: 0.25
+with_reid: false            # set true if your ultralytics build supports it

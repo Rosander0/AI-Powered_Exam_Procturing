@@ -1,0 +1,66 @@
+======================================================================
+  EXAM BEHAVIOUR REPORT
+  Video length: 23.0s   (691 frames)
+======================================================================
+
+Student 1
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 2
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 3
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 4
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 5
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 21
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 24
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 25
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 26
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+Student 27
+   peak suspicion score : 0.0
+   flagged time         : 0.0s
+   malpractice events   : 0
+        (no malpractice detected)
+
+======================================================================
